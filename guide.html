@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solusi Google Drive | DataFlow Ranger</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://customer-assets.emergentagent.com/job_data-guide-pro/artifacts/4032xjgg_logo%20TN%20Way%20Kambas.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0fdf4",
+                100: "#dcfce7",
+                200: "#bbf7d0",
+                300: "#86efac",
+                400: "#4ade80",
+                500: "#22c55e",
+                600: "#16a34a",
+                700: "#15803d",
+                800: "#166534",
+                900: "#14532d",
+              },
+              secondary: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                200: "#bae6fd",
+                300: "#7dd3fc",
+                400: "#38bdf8",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+                800: "#075985",
+                900: "#0c4a6e",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans antialiased">
+    <nav-bar></nav-bar>
+
+    <!-- Hero Section -->
+    <section
+      class="relative py-20 bg-gradient-to-br from-secondary-50 to-primary-50"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <div class="mb-6 flex justify-center">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/d/da/Google_Drive_logo.png"
+              alt="Google Drive Logo"
+              class="h-20 w-20 object-contain"
+            />
+          </div>
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <span
+              class="bg-gradient-to-r from-secondary-600 to-primary-600 bg-clip-text text-transparent"
+            >
+              Google Drive for Desktop
+            </span>
+          </h1>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Solusi inovatif untuk mengakses, menyinkronkan, dan mengelola file
+            yang tersimpan di Google Drive langsung dari desktop komputer
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div
+            class="feature-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-secondary-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-500 transition-colors duration-300"
+            >
+              <i
+                data-feather="hard-drive"
+                class="w-8 h-8 text-secondary-600 group-hover:text-white transition-colors duration-300"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Akses Langsung</h3>
+            <p class="text-gray-600">
+              Mengakses file Google Drive langsung dari komputer tanpa browser
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div
+            class="feature-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-green-500 transition-colors duration-300"
+            >
+              <i
+                data-feather="refresh-cw"
+                class="w-8 h-8 text-green-600 group-hover:text-white transition-colors duration-300"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Sinkronisasi Otomatis
+            </h3>
+            <p class="text-gray-600">
+              File tersinkronisasi otomatis di semua perangkat yang terhubung
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div
+            class="feature-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-500 transition-colors duration-300"
+            >
+              <i
+                data-feather="users"
+                class="w-8 h-8 text-purple-600 group-hover:text-white transition-colors duration-300"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Kolaborasi Tim</h3>
+            <p class="text-gray-600">
+              Berbagi dan berkolaborasi dengan tim secara real-time
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div
+            class="feature-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-500 transition-colors duration-300"
+            >
+              <i
+                data-feather="shield"
+                class="w-8 h-8 text-red-600 group-hover:text-white transition-colors duration-300"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Keamanan Data</h3>
+            <p class="text-gray-600">
+              Data tersimpan aman di cloud dengan enkripsi tingkat tinggi
+            </p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div
+            class="feature-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-yellow-500 transition-colors duration-300"
+            >
+              <i
+                data-feather="zap"
+                class="w-8 h-8 text-yellow-600 group-hover:text-white transition-colors duration-300"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Akses Cepat</h3>
+            <p class="text-gray-600">
+              Streaming atau mirroring file sesuai kebutuhan penyimpanan
+            </p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div
+            class="feature-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-500 transition-colors duration-300"
+            >
+              <i
+                data-feather="cloud"
+                class="w-8 h-8 text-primary-600 group-hover:text-white transition-colors duration-300"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Cloud Storage</h3>
+            <p class="text-gray-600">
+              Penyimpanan cloud unlimited untuk data organisasi
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits & Limitations -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- Benefits -->
+          <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+            <div class="flex items-center gap-4 mb-8">
+              <div
+                class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center"
+              >
+                <i
+                  data-feather="check-circle"
+                  class="w-6 h-6 text-green-600"
+                ></i>
+              </div>
+              <h2 class="text-2xl md:text-3xl font-bold text-gray-900">
+                Manfaat
+              </h2>
+            </div>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="text-green-500 mt-1">✓</span>
+                <span class="text-gray-700"
+                  >Kemudahan akses data dari mana saja</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-green-500 mt-1">✓</span>
+                <span class="text-gray-700"
+                  >Penyimpanan yang efisien dan terorganisir</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-green-500 mt-1">✓</span>
+                <span class="text-gray-700"
+                  >Kolaborasi tim yang lebih baik</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-green-500 mt-1">✓</span>
+                <span class="text-gray-700"
+                  >Backup otomatis mencegah kehilangan data</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-green-500 mt-1">✓</span>
+                <span class="text-gray-700"
+                  >Integrasi dengan Microsoft Office</span
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Limitations -->
+          <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+            <div class="flex items-center gap-4 mb-8">
+              <div
+                class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center"
+              >
+                <i
+                  data-feather="alert-circle"
+                  class="w-6 h-6 text-yellow-600"
+                ></i>
+              </div>
+              <h2 class="text-2xl md:text-3xl font-bold text-gray-900">
+                Keterbatasan
+              </h2>
+            </div>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="text-yellow-500 mt-1">!</span>
+                <span class="text-gray-700"
+                  >Mode mirror memerlukan ruang penyimpanan lokal</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-yellow-500 mt-1">!</span>
+                <span class="text-gray-700"
+                  >Perlu manajemen ruang dan file yang baik</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-yellow-500 mt-1">!</span>
+                <span class="text-gray-700"
+                  >Mungkin kompleks untuk pengguna pemula</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart ASN Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-gradient-to-r from-primary-600 to-secondary-600 rounded-3xl p-8 md:p-16 text-white"
+        >
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                Smart ASN & Transformasi Digital
+              </h2>
+              <p class="text-xl opacity-90 mb-8">
+                Solusi ini mendukung konsep Smart ASN dengan meningkatkan
+                literasi digital, efisiensi administrasi, dan transparansi data
+              </p>
+              <div class="grid grid-cols-3 gap-4 text-center">
+                <div class="bg-white bg-opacity-20 p-4 rounded-xl">
+                  <div class="text-3xl font-bold">📚</div>
+                  <div class="text-sm mt-2">Literasi Digital</div>
+                </div>
+                <div class="bg-white bg-opacity-20 p-4 rounded-xl">
+                  <div class="text-3xl font-bold">⚡</div>
+                  <div class="text-sm mt-2">Efisiensi Admin</div>
+                </div>
+                <div class="bg-white bg-opacity-20 p-4 rounded-xl">
+                  <div class="text-3xl font-bold">📊</div>
+                  <div class="text-sm mt-2">Transparansi Data</div>
+                </div>
+              </div>
+            </div>
+            <div class="flex justify-center">
+              <img
+                src="http://static.photos/technology/640x360/88"
+                alt="Transformasi Digital"
+                class="rounded-2xl shadow-2xl w-full max-w-md"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BerAKHLAK Section -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Nilai <span class="text-primary-600">BerAKHLAK</span>
+          </h2>
+          <p class="text-lg text-gray-600">
+            Solusi ini mengadopsi nilai-nilai BerAKHLAK dalam implementasinya
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="text-3xl font-bold text-primary-600 mb-2">6</div>
+            <div class="text-sm text-gray-600">Berorientasi Pelayanan</div>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="text-3xl font-bold text-secondary-600 mb-2">9</div>
+            <div class="text-sm text-gray-600">Akuntabel</div>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="text-3xl font-bold text-green-600 mb-2">10</div>
+            <div class="text-sm text-gray-600">Kompeten</div>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="text-3xl font-bold text-purple-600 mb-2">3</div>
+            <div class="text-sm text-gray-600">Harmonis</div>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="text-3xl font-bold text-yellow-600 mb-2">4</div>
+            <div class="text-sm text-gray-600">Loyal</div>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="text-3xl font-bold text-red-600 mb-2">8</div>
+            <div class="text-sm text-gray-600">Adaptif</div>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-lg text-center hover:shadow-xl transition-shadow duration-300 md:col-span-3 lg:col-span-6"
+          >
+            <div class="text-3xl font-bold text-indigo-600 mb-2">9</div>
+            <div class="text-sm text-gray-600">Kolaboratif</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer-component></footer-component>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>

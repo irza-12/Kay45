@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Implementasi | DataFlow Ranger</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://customer-assets.emergentagent.com/job_data-guide-pro/artifacts/4032xjgg_logo%20TN%20Way%20Kambas.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0fdf4",
+                100: "#dcfce7",
+                200: "#bbf7d0",
+                300: "#86efac",
+                400: "#4ade80",
+                500: "#22c55e",
+                600: "#16a34a",
+                700: "#15803d",
+                800: "#166534",
+                900: "#14532d",
+              },
+              secondary: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                200: "#bae6fd",
+                300: "#7dd3fc",
+                400: "#38bdf8",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+                800: "#075985",
+                900: "#0c4a6e",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans antialiased">
+    <nav-bar></nav-bar>
+
+    <!-- Hero Section -->
+    <section
+      class="relative py-20 bg-gradient-to-br from-primary-50 to-secondary-50"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <span
+              class="bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent"
+            >
+              4 Aktivitas Utama
+            </span>
+          </h1>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Tahapan lengkap implementasi optimalisasi pengelolaan data dengan
+            Google Drive for Desktop
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Activity 1 -->
+          <div
+            class="activity-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center text-white font-bold text-2xl"
+              >
+                1
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900">
+                  Menyusun Panduan Pengelolaan Data
+                </h3>
+                <div class="flex gap-2 mt-2">
+                  <span
+                    class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Kompeten</span
+                  >
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Adaptif</span
+                  >
+                  <span
+                    class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >+1</span
+                  >
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 mb-6">
+              Penyusunan panduan lengkap untuk pengelolaan data menggunakan
+              Google Drive
+            </p>
+
+            <div class="space-y-4">
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">
+                  Tahapan Kegiatan:
+                </h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Identifikasi fitur penting
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Penyusunan draft panduan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Penambahan screenshot
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Uji coba panduan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Evaluasi panduan
+                  </li>
+                </ul>
+              </div>
+
+              <div class="border-l-4 border-green-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">Output/Hasil:</h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Catatan identifikasi fitur
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Draft panduan penggunaan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Panduan digital lengkap
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Testimoni pengguna
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Panduan final
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Activity 2 -->
+          <div
+            class="activity-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center text-white font-bold text-2xl"
+              >
+                2
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900">
+                  Pemasangan Aplikasi pada Perangkat
+                </h3>
+                <div class="flex gap-2 mt-2">
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Adaptif</span
+                  >
+                  <span
+                    class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Kompeten</span
+                  >
+                  <span
+                    class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >+1</span
+                  >
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 mb-6">
+              Instalasi dan konfigurasi Google Drive for Desktop pada perangkat
+              kerja
+            </p>
+
+            <div class="space-y-4">
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">
+                  Tahapan Kegiatan:
+                </h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Persiapan perangkat
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Instalasi Google Drive for Desktop
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Konfigurasi folder kerja
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Pengaturan sinkronisasi
+                  </li>
+                </ul>
+              </div>
+
+              <div class="border-l-4 border-green-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">Output/Hasil:</h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Perangkat siap pakai
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Aplikasi terinstal
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Folder tersinkronisasi
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Sinkronisasi aktif
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Activity 3 -->
+          <div
+            class="activity-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center text-white font-bold text-2xl"
+              >
+                3
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900">
+                  Pengelolaan Data Hasil Kegiatan
+                </h3>
+                <div class="flex gap-2 mt-2">
+                  <span
+                    class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Akuntabel</span
+                  >
+                  <span
+                    class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Kompeten</span
+                  >
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Berorientasi Pelayanan</span
+                  >
+                  <span
+                    class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >+1</span
+                  >
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 mb-6">
+              Pengumpulan, input, dan verifikasi data kegiatan ke dalam sistem
+            </p>
+
+            <div class="space-y-4">
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">
+                  Tahapan Kegiatan:
+                </h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Pengumpulan data
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Input data ke folder
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Verifikasi kelengkapan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Penyimpanan & sinkronisasi
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Pengecekan hasil
+                  </li>
+                </ul>
+              </div>
+
+              <div class="border-l-4 border-green-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">Output/Hasil:</h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Data terkumpul
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Data tersimpan di folder
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Data terverifikasi
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Data tersinkronisasi
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Sinkronisasi berhasil
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Activity 4 -->
+          <div
+            class="activity-card group bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center text-white font-bold text-2xl"
+              >
+                4
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900">
+                  Evaluasi dan Perbaikan
+                </h3>
+                <div class="flex gap-2 mt-2">
+                  <span
+                    class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Akuntabel</span
+                  >
+                  <span
+                    class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Kompeten</span
+                  >
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Adaptif</span
+                  >
+                  <span
+                    class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Kolaboratif</span
+                  >
+                  <span
+                    class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >+2</span
+                  >
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 mb-6">
+              Pemantauan, identifikasi kendala, dan perbaikan proses
+            </p>
+
+            <div class="space-y-4">
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">
+                  Tahapan Kegiatan:
+                </h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Pemantauan pelaksanaan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Identifikasi kendala
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Diskusi solusi
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Implementasi perbaikan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-500 mt-1">•</span>
+                    Laporan evaluasi
+                  </li>
+                </ul>
+              </div>
+
+              <div class="border-l-4 border-green-500 pl-4">
+                <h4 class="font-semibold text-gray-900 mb-2">Output/Hasil:</h4>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Data pemantauan
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Daftar kendala
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Daftar solusi
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Proses diperbaiki
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-500 mt-1">✓</span>
+                    Laporan evaluasi
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Jadwal <span class="text-primary-600">Rencana Aktualisasi</span>
+          </h2>
+          <p class="text-lg text-gray-600">
+            Jadwal pelaksanaan kegiatan dari November hingga Desember 2025
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Activity 1 Timeline -->
+            <div class="timeline-item relative">
+              <div
+                class="absolute top-0 left-1/2 transform -translate-x-1/2 w-px h-full bg-gray-300 md:hidden"
+              ></div>
+              <div
+                class="absolute top-0 left-0 w-full h-px bg-gray-300 lg:hidden"
+              ></div>
+
+              <div
+                class="relative z-10 bg-white p-6 rounded-2xl shadow-lg border border-gray-100"
+              >
+                <div
+                  class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white font-bold mb-4"
+                >
+                  1
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">
+                  Menyusun Panduan
+                </h3>
+                <p class="text-sm text-gray-600 mb-4">14 - 21 November 2025</p>
+                <div
+                  class="bg-blue-50 px-3 py-1 rounded-full text-center text-sm font-semibold text-blue-600"
+                >
+                  8 Hari
+                </div>
+              </div>
+            </div>
+
+            <!-- Activity 2 Timeline -->
+            <div class="timeline-item relative">
+              <div
+                class="absolute top-0 left-1/2 transform -translate-x-1/2 w-px h-full bg-gray-300 md:hidden"
+              ></div>
+              <div
+                class="absolute top-0 left-0 w-full h-px bg-gray-300 lg:hidden"
+              ></div>
+
+              <div
+                class="relative z-10 bg-white p-6 rounded-2xl shadow-lg border border-gray-100"
+              >
+                <div
+                  class="w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-white font-bold mb-4"
+                >
+                  2
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">
+                  Pemasangan Aplikasi
+                </h3>
+                <p class="text-sm text-gray-600 mb-4">24 - 28 November 2025</p>
+                <div
+                  class="bg-green-50 px-3 py-1 rounded-full text-center text-sm font-semibold text-green-600"
+                >
+                  5 Hari
+                </div>
+              </div>
+            </div>
+
+            <!-- Activity 3 Timeline -->
+            <div class="timeline-item relative">
+              <div
+                class="absolute top-0 left-1/2 transform -translate-x-1/2 w-px h-full bg-gray-300 md:hidden"
+              ></div>
+              <div
+                class="absolute top-0 left-0 w-full h-px bg-gray-300 lg:hidden"
+              ></div>
+
+              <div
+                class="relative z-10 bg-white p-6 rounded-2xl shadow-lg border border-gray-100"
+              >
+                <div
+                  class="w-12 h-12 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold mb-4"
+                >
+                  3
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">
+                  Pengelolaan Data
+                </h3>
+                <p class="text-sm text-gray-600 mb-4">1 - 11 Desember 2025</p>
+                <div
+                  class="bg-purple-50 px-3 py-1 rounded-full text-center text-sm font-semibold text-purple-600"
+                >
+                  11 Hari
+                </div>
+              </div>
+            </div>
+
+            <!-- Activity 4 Timeline -->
+            <div class="timeline-item relative">
+              <div
+                class="absolute top-0 left-1/2 transform -translate-x-1/2 w-px h-full bg-gray-300 md:hidden"
+              ></div>
+              <div
+                class="absolute top-0 left-0 w-full h-px bg-gray-300 lg:hidden"
+              ></div>
+
+              <div
+                class="relative z-10 bg-white p-6 rounded-2xl shadow-lg border border-gray-100"
+              >
+                <div
+                  class="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-full flex items-center justify-center text-white font-bold mb-4"
+                >
+                  4
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">
+                  Evaluasi & Perbaikan
+                </h3>
+                <p class="text-sm text-gray-600 mb-4">12 - 18 Desember 2025</p>
+                <div
+                  class="bg-red-50 px-3 py-1 rounded-full text-center text-sm font-semibold text-red-600"
+                >
+                  7 Hari
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week Legend -->
+          <div
+            class="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4"
+          >
+            <div class="bg-gray-50 p-4 rounded-xl text-center">
+              <div class="font-bold text-gray-900">Minggu 1</div>
+              <div class="text-sm text-gray-600">14-20 Nov</div>
+            </div>
+            <div class="bg-gray-50 p-4 rounded-xl text-center">
+              <div class="font-bold text-gray-900">Minggu 2</div>
+              <div class="text-sm text-gray-600">21-27 Nov</div>
+            </div>
+            <div class="bg-gray-50 p-4 rounded-xl text-center">
+              <div class="font-bold text-gray-900">Minggu 3</div>
+              <div class="text-sm text-gray-600">28 Nov - 4 Des</div>
+            </div>
+            <div class="bg-gray-50 p-4 rounded-xl text-center">
+              <div class="font-bold text-gray-900">Minggu 4</div>
+              <div class="text-sm text-gray-600">5-11 Des</div>
+            </div>
+            <div class="bg-gray-50 p-4 rounded-xl text-center">
+              <div class="font-bold text-gray-900">Minggu 5</div>
+              <div class="text-sm text-gray-600">12-18 Des</div>
+            </div>
+            <div class="bg-gray-50 p-4 rounded-xl text-center">
+              <div class="font-bold text-gray-900">Minggu 6</div>
+              <div class="text-sm text-gray-600">19-25 Des</div>
+            </div>
+          </div>
+
+          <!-- Total Duration -->
+          <div
+            class="mt-12 bg-gradient-to-r from-primary-600 to-secondary-600 p-8 rounded-2xl text-white text-center"
+          >
+            <h3 class="text-2xl font-bold mb-2">Total Durasi Pelaksanaan</h3>
+            <p class="text-lg opacity-90 mb-4">
+              14 November 2025 - 18 Desember 2025
+            </p>
+            <div class="text-4xl font-bold">35 Hari Kerja</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer-component></footer-component>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>

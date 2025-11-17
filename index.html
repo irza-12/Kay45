@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DataFlow Ranger | Panduan Pengelolaan Data TN Way Kambas</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://customer-assets.emergentagent.com/job_data-guide-pro/artifacts/4032xjgg_logo%20TN%20Way%20Kambas.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0fdf4",
+                100: "#dcfce7",
+                200: "#bbf7d0",
+                300: "#86efac",
+                400: "#4ade80",
+                500: "#22c55e",
+                600: "#16a34a",
+                700: "#15803d",
+                800: "#166534",
+                900: "#14532d",
+              },
+              secondary: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                200: "#bae6fd",
+                300: "#7dd3fc",
+                400: "#38bdf8",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+                800: "#075985",
+                900: "#0c4a6e",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans antialiased">
+    <nav-bar></nav-bar>
+
+    <!-- Hero Section -->
+    <section
+      class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-primary-50 to-secondary-50"
+    >
+      <div class="absolute inset-0 bg-black opacity-5"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="text-center lg:text-left">
+            <div class="mb-6 flex justify-center lg:justify-start">
+              <img
+                src="https://customer-assets.emergentagent.com/job_data-guide-pro/artifacts/4032xjgg_logo%20TN%20Way%20Kambas.png"
+                alt="Logo TN Way Kambas"
+                class="h-24 w-24 object-contain animate-float"
+              />
+            </div>
+            <h1
+              class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6"
+            >
+              <span
+                class="bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent"
+              >
+                Panduan Pengelolaan Data
+              </span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-4 font-medium">
+              TN Way Kambas
+            </p>
+            <p class="text-lg text-gray-500 mb-8 max-w-2xl">
+              Optimalisasi Pengelolaan Data Google Drive for Desktop di SPTN
+              Wilayah II Bungur
+            </p>
+            <div
+              class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+            >
+              <a
+                href="guide.html"
+                class="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-full text-white font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+              >
+                <i data-feather="book-open" class="w-5 h-5"></i>
+                Mulai Panduan
+              </a>
+              <a
+                href="implementation.html"
+                class="btn-secondary inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold border-2 border-secondary-500 text-secondary-600 hover:bg-secondary-500 hover:text-white transform hover:scale-105 transition-all duration-300"
+              >
+                <i data-feather="calendar" class="w-5 h-5"></i>
+                Timeline Kegiatan
+              </a>
+            </div>
+          </div>
+          <div class="relative">
+            <img
+              src="http://static.photos/nature/1200x630/42"
+              alt="Ilustrasi Pengelolaan Data"
+              class="rounded-2xl shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-500"
+            />
+            <div
+              class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl"
+            >
+              <div class="flex items-center gap-4">
+                <div class="text-center">
+                  <div class="text-3xl font-bold text-primary-600">4</div>
+                  <div class="text-sm text-gray-500">Aktivitas</div>
+                </div>
+                <div class="w-px h-12 bg-gray-200"></div>
+                <div class="text-center">
+                  <div class="text-3xl font-bold text-secondary-600">100%</div>
+                  <div class="text-sm text-gray-500">Optimalisasi</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"
+      >
+        <i data-feather="chevron-down" class="w-8 h-8 text-gray-400"></i>
+      </div>
+    </section>
+
+    <!-- USG Analysis Section -->
+    <section id="isu" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Identifikasi Isu <span class="text-primary-600">Permasalahan</span>
+          </h2>
+          <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+            Analisis USG (Urgency, Seriousness, Growth) mengidentifikasi tiga
+            isu utama dalam pengelolaan data
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Issue 1 -->
+          <div
+            class="issue-card group relative bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-red-400 to-red-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"
+            ></div>
+            <div class="flex items-center justify-between mb-4">
+              <span
+                class="text-sm font-semibold text-red-600 uppercase tracking-wider"
+                >USG Score: 11</span
+              >
+              <div
+                class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center"
+              >
+                <i
+                  data-feather="alert-triangle"
+                  class="w-6 h-6 text-red-600"
+                ></i>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Disiplin Pengumpulan Laporan
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Keterlambatan pengumpulan, format tidak sesuai, dan dokumentasi
+              kegiatan yang kurang lengkap.
+            </p>
+            <div class="space-y-2">
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="trending-down" class="w-4 h-4"></i>
+                <span>Menurunnya akuntabilitas</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="eye-off" class="w-4 h-4"></i>
+                <span>Transparansi berkurang</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="file-text" class="w-4 h-4"></i>
+                <span>Laporan kinerja tidak akurat</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Issue 2 - Core Issue -->
+          <div
+            class="issue-card group relative bg-white p-8 rounded-2xl shadow-lg border-2 border-primary-500 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
+          >
+            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+              <span
+                class="bg-primary-500 text-white px-4 py-1 rounded-full text-sm font-bold"
+                >CORE ISSUE</span
+              >
+            </div>
+            <div
+              class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-400 to-primary-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"
+            ></div>
+            <div class="flex items-center justify-between mb-4">
+              <span
+                class="text-sm font-semibold text-primary-600 uppercase tracking-wider"
+                >USG Score: 13</span
+              >
+              <div
+                class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center"
+              >
+                <i data-feather="database" class="w-6 h-6 text-primary-600"></i>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Pengelolaan Data Hasil Kegiatan
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Data tidak terdokumentasi dengan baik, risiko kehilangan data
+              karena penyimpanan di perangkat pribadi tanpa backup.
+            </p>
+            <div class="space-y-2">
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="x-circle" class="w-4 h-4"></i>
+                <span>Kehilangan data penting</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="search" class="w-4 h-4"></i>
+                <span>Kesulitan penyusunan laporan</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="trending-down" class="w-4 h-4"></i>
+                <span>Kinerja institusi terhambat</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Issue 3 -->
+          <div
+            class="issue-card group relative bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
+          >
+            <div
+              class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-yellow-400 to-yellow-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"
+            ></div>
+            <div class="flex items-center justify-between mb-4">
+              <span
+                class="text-sm font-semibold text-yellow-600 uppercase tracking-wider"
+                >USG Score: 12</span
+              >
+              <div
+                class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center"
+              >
+                <i data-feather="folder" class="w-6 h-6 text-yellow-600"></i>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Sistem Pengarsipan Digital
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Sistem pengarsipan tidak terorganisir, tidak terstandar, dan tidak
+              terintegrasi dengan baik.
+            </p>
+            <div class="space-y-2">
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="search" class="w-4 h-4"></i>
+                <span>Kesulitan pencarian dokumen</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="zap" class="w-4 h-4"></i>
+                <span>Efisiensi menurun</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-gray-500">
+                <i data-feather="settings" class="w-4 h-4"></i>
+                <span>Administrasi tidak efektif</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-12 bg-gradient-to-r from-primary-50 to-secondary-50 p-8 rounded-2xl border border-primary-200"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center flex-shrink-0"
+            >
+              <i data-feather="target" class="w-8 h-8 text-primary-600"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Core Issue Terpilih
+              </h3>
+              <p class="text-gray-700">
+                Belum Tersedianya Pengelolaan Data Hasil Kegiatan secara Terpadu
+                - Issue ini mendapat skor tertinggi (13) dalam analisis USG dan
+                berdampak signifikan terhadap kinerja organisasi
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fishbone Diagram Section -->
+    <section id="analisis" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Analisis <span class="text-primary-600">Fishbone Diagram</span>
+          </h2>
+          <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+            Identifikasi akar masalah dari berbagai aspek menggunakan metode
+            Fishbone (Cause and Effect)
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+          <div class="text-center mb-12">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">
+              Belum Optimalnya Pengelolaan Data Hasil Kegiatan
+            </h3>
+            <div
+              class="inline-block bg-primary-100 text-primary-800 px-6 py-2 rounded-full font-semibold"
+            >
+              Core Problem
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
+            <!-- Manusia -->
+            <div class="fishbone-category">
+              <div
+                class="category-header bg-red-500 text-white p-4 rounded-xl text-center font-bold mb-4"
+              >
+                <i data-feather="users" class="w-6 h-6 mx-auto mb-2"></i>
+                Manusia
+              </div>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-red-500 mt-1">•</span>
+                  Kurangnya pemahaman pentingnya keamanan data
+                </li>
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-red-500 mt-1">•</span>
+                  Kedisiplinan input dan penyimpanan data lemah
+                </li>
+              </ul>
+            </div>
+
+            <!-- Mesin/Perangkat -->
+            <div class="fishbone-category">
+              <div
+                class="category-header bg-blue-500 text-white p-4 rounded-xl text-center font-bold mb-4"
+              >
+                <i data-feather="monitor" class="w-6 h-6 mx-auto mb-2"></i>
+                Mesin/Perangkat
+              </div>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-blue-500 mt-1">•</span>
+                  Belum adanya pengelolaan penyimpanan data yang terintegrasi
+                </li>
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-blue-500 mt-1">•</span>
+                  Perangkat pribadi masih dominan digunakan
+                </li>
+              </ul>
+            </div>
+
+            <!-- Metode -->
+            <div class="fishbone-category">
+              <div
+                class="category-header bg-green-500 text-white p-4 rounded-xl text-center font-bold mb-4"
+              >
+                <i data-feather="settings" class="w-6 h-6 mx-auto mb-2"></i>
+                Metode
+              </div>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-green-500 mt-1">•</span>
+                  Belum ada SOP pengelolaan data
+                </li>
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-green-500 mt-1">•</span>
+                  Belum ada standardisasi pengelolaan data rutin
+                </li>
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-green-500 mt-1">•</span>
+                  Proses penyimpanan masih manual
+                </li>
+              </ul>
+            </div>
+
+            <!-- Manajemen -->
+            <div class="fishbone-category">
+              <div
+                class="category-header bg-purple-500 text-white p-4 rounded-xl text-center font-bold mb-4"
+              >
+                <i data-feather="briefcase" class="w-6 h-6 mx-auto mb-2"></i>
+                Manajemen
+              </div>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-purple-500 mt-1">•</span>
+                  Belum ada evaluasi berkala pengelolaan data
+                </li>
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-purple-500 mt-1">•</span>
+                  Belum ada indikator khusus pengelolaan data
+                </li>
+              </ul>
+            </div>
+
+            <!-- Lingkungan -->
+            <div class="fishbone-category">
+              <div
+                class="category-header bg-yellow-500 text-white p-4 rounded-xl text-center font-bold mb-4"
+              >
+                <i data-feather="globe" class="w-6 h-6 mx-auto mb-2"></i>
+                Lingkungan
+              </div>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-yellow-500 mt-1">•</span>
+                  Banyak data belum terdokumentasi
+                </li>
+                <li class="flex items-start gap-2 text-sm text-gray-700">
+                  <span class="text-yellow-500 mt-1">•</span>
+                  Dokumen penting masih fisik tanpa salinan digital
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="mt-12 bg-gradient-to-r from-red-50 to-red-100 p-8 rounded-2xl border border-red-200"
+          >
+            <h4
+              class="text-xl font-bold text-red-900 mb-4 flex items-center gap-2"
+            >
+              <i data-feather="alert-circle" class="w-6 h-6"></i>
+              Akar Penyebab Masalah
+            </h4>
+            <ol class="space-y-3">
+              <li class="flex items-start gap-3">
+                <span
+                  class="flex-shrink-0 w-8 h-8 bg-red-500 text-white rounded-full flex items-center justify-center font-bold"
+                  >1</span
+                >
+                <span class="text-gray-800"
+                  >Belum adanya pengelolaan data yang terintegrasi</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="flex-shrink-0 w-8 h-8 bg-red-500 text-white rounded-full flex items-center justify-center font-bold"
+                  >2</span
+                >
+                <span class="text-gray-800"
+                  >Rendahnya kesadaran pegawai terhadap pengelolaan data</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="flex-shrink-0 w-8 h-8 bg-red-500 text-white rounded-full flex items-center justify-center font-bold"
+                  >3</span
+                >
+                <span class="text-gray-800"
+                  >Belum optimalnya pengelolaan tata kelola data</span
+                >
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-600 to-secondary-600">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+          Siap Mengoptimalkan Pengelolaan Data?
+        </h2>
+        <p class="text-xl text-white opacity-90 mb-8">
+          Pelajari solusi inovatif dengan Google Drive for Desktop dan
+          transformasi digital di TN Way Kambas
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="guide.html"
+            class="bg-white text-primary-600 px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 hover:bg-gray-100 transform hover:scale-105 transition-all duration-300"
+          >
+            <i data-feather="arrow-right" class="w-5 h-5"></i>
+            Lihat Solusi
+          </a>
+          <a
+            href="implementation.html"
+            class="bg-white bg-opacity-20 text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 hover:bg-opacity-30 transform hover:scale-105 transition-all duration-300"
+          >
+            <i data-feather="calendar" class="w-5 h-5"></i>
+            Jadwal Implementasi
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer-component></footer-component>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>
